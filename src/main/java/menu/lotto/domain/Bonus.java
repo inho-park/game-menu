@@ -1,9 +1,9 @@
 package menu.lotto.domain;
 
-import lotto.util.InputChecker;
+import menu.lotto.util.InputChecker;
 
-import static lotto.message.ExceptionMessage.BONUS_DUP_WINNING_EXCEPTION_MESSAGE;
-import static lotto.message.ExceptionMessage.BONUS_NUMBER_EXCEPTION_MESSAGE;
+import static menu.lotto.message.ExceptionMessage.BONUS_DUP_WINNING_EXCEPTION_MESSAGE;
+import static menu.lotto.message.ExceptionMessage.BONUS_NUMBER_EXCEPTION_MESSAGE;
 
 public class Bonus {
     private int bonusNumber;
