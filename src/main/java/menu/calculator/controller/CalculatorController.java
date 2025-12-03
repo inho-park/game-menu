@@ -3,8 +3,9 @@ package menu.calculator.controller;
 import menu.calculator.service.CalculatorService;
 import menu.calculator.view.InputView;
 import menu.calculator.view.ResultView;
+import menu.controller.Controller;
 
-public class CalculatorController {
+public class CalculatorController implements Controller {
     private final InputView inputView = new InputView();
     private final ResultView resultView = new ResultView();
     private final CalculatorService calculatorService = new CalculatorService();
