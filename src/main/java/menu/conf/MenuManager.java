@@ -8,11 +8,11 @@ import menu.controller.Controller;
 import menu.lotto.controller.LottoController;
 import menu.racingcar.controller.RacingcarController;
 
-public class menuManager {
+public class MenuManager {
     final private int [] numCheckList = {1, 2, 3, 0};
     private Controller controller;
 
-    public menuManager(String input) {
+    public MenuManager(String input) {
         try {
             int num = Integer.parseInt(input);
             validCheckNum(num);
@@ -39,10 +39,16 @@ public class menuManager {
         switch (num) {
             case 1:
                 controller = new CalculatorController();
+                break;
             case 2:
                 controller = new RacingcarController();
+                break;
             case 3:
                 controller = new LottoController();
+                break;
+            case 4:
+                controller = null;
+                break;
         }
     }
 }
